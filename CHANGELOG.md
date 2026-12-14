@@ -1,3 +1,79 @@
+## Release [v10.0.0](https://github.com/sourcefuse/loopback4-helmet/compare/v9.0.1..v10.0.0) December 14, 2026
+Welcome to the December 14, 2026 release of loopback4-helmet. There are many updates in this version that we hope you will like, the key highlights include:
+
+  - [](https://github.com/sourcefuse/loopback4-helmet/issues/166) :- [refactor(chore)!: compile with typescript 7 and support node 26 ](https://github.com/sourcefuse/loopback4-helmet/commit/46bd0fdb9d22a557e9400af77a0e50077492b91c) was commited on November 27, 2026 by [Piyush Singh Gaur](mailto:piyush.singh@sourcefuse.com)
+    
+      - * chore(deps): compile with typescript 7 native compiler
+      
+      - - bump devDependencies: @loopback/build 13, eslint-config 17, testlab 9,
+      
+      -  typescript-eslint 8, @types/node 22
+      
+      - - install typescript 7.0.2 as @typescript/native for lb-tsc, and alias
+      
+      -  typescript to @typescript/typescript6 for the compiler API that eslint uses
+      
+      - - regenerate package-lock.json
+      
+      - - ignore src/release_notes JS in eslint; it sits outside the TS project
+      
+      - GH-166
+      
+      - * refactor(chore): add node 26 support and upgrade loopback packages
+      
+      - - engines &#34;22 || 24 || 26&#34;; CI matrix adds node 26
+      
+      - - bump @loopback/core 8, rest 16, boot 9, context 9
+      
+      - - override @loopback/core and @loopback/repository: boot 9, rest 16 and
+      
+      -  repository-json-schema 10 still declare peers on core ^7 / repository ^8
+      
+      - BREAKING CHANGE: Yes
+      
+      - GH-166
+      
+      - * fix(deps): resolve high and critical trivy vulnerabilities
+      
+      - - npm audit fix: proxy-addr 2.0.8, body-parser 2.4.0 / 1.20.9,
+      
+      -  brace-expansion 5.0.12, fast-uri 3.1.9, undici 6.29.1
+      
+      - BREAKING CHANGE: Yes
+      
+      - GH-166
+      
+  
+  - [](https://github.com/sourcefuse/loopback4-helmet/issues/164) :- [fix(ci-cd): bump github actions to node 24 runtimes ](https://github.com/sourcefuse/loopback4-helmet/commit/f7c1b0e9002c7f101e9c96a3e83d2f81af13afd0) was commited on August 19, 2026 by [Piyush Singh Gaur](mailto:piyush.singh@sourcefuse.com)
+    
+      - Clears the &#34;Node.js 20 is deprecated&#34; annotation emitted on every workflow run
+      
+      - by moving off action majors that still declare using: node20.
+      
+      - - bump actions/checkout from v4 to v5 in main.yaml, release.yaml,
+      
+      -  sync-docs.yaml (both checkout steps) and trivy.yaml
+      
+      - - bump actions/setup-node from v4 to v5 in main.yaml and release.yaml
+      
+      - - bump release.yaml node-version from &#39;22&#39; to &#39;24&#39;, within the
+      
+      -  &#34;22 || 24&#34; range declared in package.json engines
+      
+      - - drop the stale &#34;# UPDATED to v4&#34; comment on the setup-node step
+      
+      - - leave the main.yaml CI matrix [22, 24] unchanged; it already covers
+      
+      -  Node 24 and dropping 22 would reduce coverage
+      
+      - - leave the SHA-pinned aquasecurity/trivy-action step unchanged
+      
+      - GH-164
+      
+  
+Clink on the above links to understand the changes in detail.
+  ___
+
 ## Release [v9.0.1](https://github.com/sourcefuse/loopback4-helmet/compare/v9.0.0..v9.0.1) August 11, 2026
 Welcome to the August 11, 2026 release of loopback4-helmet. There are many updates in this version that we hope you will like, the key highlights include:
 
